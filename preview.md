@@ -12,4 +12,8 @@
 * fftshift和fftunshift
 * 二维的fft（以合数fft为基础）
 
-具体可以看我的[博客](https://www.jianshu.com/p/8e2754370e76)
+具体可以看我的 
+
+1.[合数fft](https://www.jianshu.com/p/8e2754370e76)博客
+
+2.[一般化的fft，输入长度可以是任意包括素数长度](https://www.jianshu.com/p/332c7325a4fc)
